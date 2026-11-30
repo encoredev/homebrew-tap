@@ -8,12 +8,12 @@ class EncoreBeta < Formula
   # absolute IDs Homebrew would write instead.
   preserve_rpath
 
-  release_version = "2.0.0-beta.16"
+  release_version = "2.0.0-beta.17"
   checksums = {
-    "aarch64-apple-darwin" => "cebace8951188bc523f508376e46fc67a8ab4959865dacde270bae7702795e60",
-    "x86_64-apple-darwin" => "30ae0e51e49837be3065daae5f293bc585e463551efbb1c79883d7c293b2826d",
-    "aarch64-unknown-linux-gnu" => "29a370c0494b25435f5ef22e18417deb6df81c9dc0af636fb78e8435770f250d",
-    "x86_64-unknown-linux-gnu" => "57ae98a9f9de3f4fe29208155aff2e418a7418245871dc5826d361181e298fa1",
+    "aarch64-apple-darwin" => "22bf3eb087a02bb3d3c997c7dd51a3a9e64bdded8a3a9aaf7abee03266125162",
+    "x86_64-apple-darwin" => "bbc166d0191ccd8e8fb2db2e76c7220fef9c6bdd4399976e1c0f70f96a50ceda",
+    "aarch64-unknown-linux-gnu" => "53efe212baf5bc7de8364b0fb92df14a0d6baf5c3cd2d5ad9cd52240be67fe7b",
+    "x86_64-unknown-linux-gnu" => "0d0e46f7e0e432fd796c4ed92b31399e19a94fdf37ed0247fefcb427c37adddf",
   }
 
   arch = "aarch64"
