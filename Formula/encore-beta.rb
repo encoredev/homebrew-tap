@@ -8,12 +8,12 @@ class EncoreBeta < Formula
   # absolute IDs Homebrew would write instead.
   preserve_rpath
 
-  release_version = "2.0.0-beta.17"
+  release_version = "2.0.0-beta.18"
   checksums = {
-    "aarch64-apple-darwin" => "22bf3eb087a02bb3d3c997c7dd51a3a9e64bdded8a3a9aaf7abee03266125162",
-    "x86_64-apple-darwin" => "bbc166d0191ccd8e8fb2db2e76c7220fef9c6bdd4399976e1c0f70f96a50ceda",
-    "aarch64-unknown-linux-gnu" => "53efe212baf5bc7de8364b0fb92df14a0d6baf5c3cd2d5ad9cd52240be67fe7b",
-    "x86_64-unknown-linux-gnu" => "0d0e46f7e0e432fd796c4ed92b31399e19a94fdf37ed0247fefcb427c37adddf",
+    "aarch64-apple-darwin" => "03746e12277a6e940a9b1175af0f9ce1e348ac2f7635b165e7e4a2c5f9c69b46",
+    "x86_64-apple-darwin" => "cddfa1e5d95f8e782484b9c6e891bf48acef3e479a38927327f33a89acfb31da",
+    "aarch64-unknown-linux-gnu" => "c91602ef7e4c4a42270ebc3a6c6227057f275422abd9667912dce6ac7c74e647",
+    "x86_64-unknown-linux-gnu" => "4c6880e12d6d5b394c43007118591d5c2f19bda38ff087b63e19f03b0d398586",
   }
 
   arch = "aarch64"
@@ -33,6 +33,10 @@ class EncoreBeta < Formula
   def install
     libexec.install Dir["*"]
     bin.install_symlink libexec/"bin/encore" => "encore-beta"
+    executable = bin/"encore-beta"
+    if quiet_system executable, "completion", "bash"
+      generate_completions_from_executable(executable, "completion")
+    end
 
     # `git push` to an encore:// remote runs git-remote-encore, which git
     # finds on PATH by that exact name, so only one formula can link it.
