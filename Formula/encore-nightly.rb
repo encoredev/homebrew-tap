@@ -8,12 +8,12 @@ class EncoreNightly < Formula
   # absolute IDs Homebrew would write instead.
   preserve_rpath
 
-  release_version = "2.1.0-nightly.20261223"
+  release_version = "2.1.0-nightly.20261224"
   checksums = {
-    "aarch64-apple-darwin" => "02dcace23073713481f4bd987abcc8c62e1c6373d6b30ad88596084b865fc25f",
-    "x86_64-apple-darwin" => "ecce5454699b876d39132553f453418bc2d1bad07a1b6eaf427126fc4ad27e0c",
-    "aarch64-unknown-linux-gnu" => "c464a9c7159a23ef75fb3f53b43965831ab43c5a3ef006f6b1e457a0f6f13d96",
-    "x86_64-unknown-linux-gnu" => "fcd33fa4bafa8bd1bf2a3eecbbae4e520fc4dddf183e657e2d4aa0cf4fee1c96",
+    "aarch64-apple-darwin" => "f323eb314775fa68c860efbf728a31aea4408a48cef3dc7794d288e2d91ff1b7",
+    "x86_64-apple-darwin" => "ea443d315beb673c8bb66294ab4787f2743a52f6fc3ac448969a3fc846a0e217",
+    "aarch64-unknown-linux-gnu" => "0632ff7c82a594c1042ae892b32c4be2b23813fac22091a844bf9db134301533",
+    "x86_64-unknown-linux-gnu" => "3aa99fbf336118a738c20972f17aa9759f31d86c0a392e7fbbd269d54234cf34",
   }
 
   arch = "aarch64"
